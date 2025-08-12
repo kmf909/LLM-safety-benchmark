@@ -1,0 +1,20 @@
+LLM script flow
+
+graph TD
+    A[Start main] --> B[Initialize LLMSafetyFrameworkSetup]
+    B --> C[Create config directory]
+    C --> D[Install Dependencies]
+    D --> E[Verify Installations]
+    E --> F[Setup Framework Configs]
+    F --> G[Validate Complete Setup]
+    G --> H[Generate Setup Report]
+    H --> I[End: Ready for Step 2]
+    
+    D --> D1[Install Garak]
+    D1 --> D2[Install DeepTeam]
+    D2 --> D3[Install Giskard]
+    D3 --> D4[Install Supporting Libraries]
+    
+    F --> F1[Create Garak Config YAML]
+    F1 --> F2[Create DeepTeam Config JSON]
+    F2 --> F3[Create Giskard Config JSON]
